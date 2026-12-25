@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:08:24.016943+00:00",
+  "generated_at": "2026-12-25T09:38:17.088450+00:00",
   "sites": [
     {
       "name": "EWayBill",
@@ -8,7 +8,7 @@
       "http_status": 302,
       "protocol": "HTTP",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:07:58.553230+00:00",
+      "last_check": "2026-12-25T09:37:46.343905+00:00",
       "details": "HTTP 302 (redirect accepted) (HTTPS probe issue: Response does not match the HTTP/1.1 protocol (Invalid header token))"
     },
     {
@@ -18,18 +18,18 @@
       "http_status": 403,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:07:59.603047+00:00",
+      "last_check": "2026-12-25T09:37:47.671974+00:00",
       "details": "HTTP 403 (access denied to probe; endpoint considered reachable)"
     },
     {
       "name": "MIS",
       "url": "https://mis.ewaybillgst.gov.in",
       "status": "UP",
-      "http_status": 200,
-      "protocol": "HTTPS",
+      "http_status": 302,
+      "protocol": "HTTP",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:00.568710+00:00",
-      "details": "HTTP 200 (successful HTTP response)"
+      "last_check": "2026-12-25T09:37:50.326964+00:00",
+      "details": "HTTP 302 (redirect accepted) (HTTPS probe issue: read ECONNRESET)"
     },
     {
       "name": "Dashboard",
@@ -38,7 +38,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:01.645200+00:00",
+      "last_check": "2026-12-25T09:37:51.880415+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -48,7 +48,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:02.862375+00:00",
+      "last_check": "2026-12-25T09:37:53.211191+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -58,7 +58,7 @@
       "http_status": 302,
       "protocol": "HTTP",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:05.043459+00:00",
+      "last_check": "2026-12-25T09:37:55.921462+00:00",
       "details": "HTTP 302 (redirect accepted) (HTTPS probe issue: Response does not match the HTTP/1.1 protocol (Invalid header token))"
     },
     {
@@ -68,7 +68,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:06.953035+00:00",
+      "last_check": "2026-12-25T09:37:57.394289+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -78,7 +78,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:07.966033+00:00",
+      "last_check": "2026-12-25T09:37:58.705966+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -88,7 +88,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:09.008296+00:00",
+      "last_check": "2026-12-25T09:38:01.043769+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -98,7 +98,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:10.142755+00:00",
+      "last_check": "2026-12-25T09:38:02.384939+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -108,7 +108,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:11.164628+00:00",
+      "last_check": "2026-12-25T09:38:03.849102+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -118,7 +118,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:12.301997+00:00",
+      "last_check": "2026-12-25T09:38:05.367122+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -128,7 +128,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:13.304079+00:00",
+      "last_check": "2026-12-25T09:38:06.876089+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -138,7 +138,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:15.215934+00:00",
+      "last_check": "2026-12-25T09:38:08.971342+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -148,7 +148,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:16.267793+00:00",
+      "last_check": "2026-12-25T09:38:10.284726+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -158,7 +158,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:17.334240+00:00",
+      "last_check": "2026-12-25T09:38:11.613513+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -168,7 +168,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:18.480261+00:00",
+      "last_check": "2026-12-25T09:38:13.004044+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     },
     {
@@ -178,7 +178,7 @@
       "http_status": 200,
       "protocol": "HTTPS",
       "location": "Mumbai",
-      "last_check": "2026-12-25T09:08:19.631817+00:00",
+      "last_check": "2026-12-25T09:38:14.484217+00:00",
       "details": "HTTP 200 (successful HTTP response)"
     }
   ]
